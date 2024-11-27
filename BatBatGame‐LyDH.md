@@ -23,9 +23,19 @@
 
 
 
-Introducción
+__**Introducción**__
 
-BatBatGame es un proyecto desarrollado para la asignatura Laboratorio de Desarrollo y Herramientas (LyDH). Este videojuego busca ofrecer una experiencia entretenida mientras explora conceptos avanzados de programación y desarrollo colaborativo.
+El proyecto BatBatGame se desarrolla como parte de la asignatura Laboratorio de Desarrollo y Herramientas (LyDH). Este análisis se basa en un videojuego ya existente, con un enfoque en:
 
+Configurar el entorno de desarrollo con herramientas modernas.
+Analizar y mejorar el código mediante la integración de herramientas como Maven, SonarCloud y Doxygen.
+Implementar y documentar nuevas funcionalidades.
 El repositorio oficial del proyecto se encuentra en GitHub:
 👉 [ProyectoBatBatGame - LyDH](https://github.com/EduardoLeonArv/ProyectoBatBatGame-LyDH)
+
+
+
+
+
+
+
