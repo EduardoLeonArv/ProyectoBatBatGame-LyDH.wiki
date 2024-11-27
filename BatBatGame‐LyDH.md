@@ -37,7 +37,7 @@ Estructura del Proyecto
 
 El repositorio sigue una estructura organizada que facilita el desarrollo y análisis:
 
-ProyectoBatBatGame-LyDH/
+ProyectoBatBatGame-LyDH/* 
 ├── src/                    # Código fuente del videojuego.
 ├── assets/                 # Recursos gráficos y de audio.
 ├── docs/                   # Documentación generada con Doxygen.
