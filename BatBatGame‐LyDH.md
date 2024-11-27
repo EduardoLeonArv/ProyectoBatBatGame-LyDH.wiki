@@ -1,28 +1,30 @@
-``
+
 ![image](https://github.com/user-attachments/assets/2df9bb6f-5b91-41fd-b61e-eb6a2a414264)
 
-[Introducción]
+# Indice
 
-[Estructura del Proyecto]
+1. [Introducción]
 
-[Soporte de Herramientas]
+2. [Estructura del Proyecto]
 
-[Compilación con Maven]
+3. [Soporte de Herramientas]
 
-[Documentación con Doxygen]
+4. [Compilación con Maven]
 
-[Análisis con SonarCloud]
+5. [Documentación con Doxygen]
 
-[Implementación de Funcionalidades]
+6. [Análisis con SonarCloud]
 
-[Guía de Instalación y Ejecución]
+7. [Implementación de Funcionalidades]
 
-
-
-
+8. [Guía de Instalación y Ejecución]
 
 
-__**Introducción**__
+
+
+
+
+##  __**Introducción**__
 
 El proyecto BatBatGame se desarrolla como parte de la asignatura Laboratorio de Desarrollo y Herramientas (LyDH). Este análisis se basa en un videojuego ya existente, con un enfoque en:
 
@@ -32,7 +34,10 @@ Implementar y documentar nuevas funcionalidades.
 El repositorio oficial del proyecto se encuentra en GitHub:
 👉 [ProyectoBatBatGame - LyDH](enlace aqui)
 
-Estructura del Proyecto
+
+
+
+## Estructura del Proyecto
 
 El repositorio sigue una estructura organizada que facilita el desarrollo y análisis:
 
@@ -56,9 +61,9 @@ ProyectoBatBatGame-LyDH/*
 
 
 
-Soporte de Herramientas
+## Soporte de Herramientas
 
-Compilación con Maven
+### Compilación con Maven
 
 El proyecto está configurado para utilizar Maven como herramienta de compilación y gestión de dependencias. Los principales plugins incluidos en el archivo pom.xml son:
 
@@ -68,18 +73,18 @@ Jacoco Plugin: Para generar reportes de cobertura de código.
 
 Checkstyle Plugin: Para garantizar estándares de codificación.
 
-Documentación con Doxygen
+### Documentación con Doxygen
 
 El proyecto incluye soporte para la generación automática de documentación utilizando Doxygen. El archivo de configuración Doxyfile se encuentra en el directorio principal.
 
-Análisis con SonarCloud
+### Análisis con SonarCloud
 
 SonarCloud se utiliza para analizar el código del proyecto en términos de calidad, seguridad y cumplimiento de estándares. Los resultados del análisis se encuentran en el siguiente enlace:
 👉 [SonarCloud del proyecto](enlace aqui)
 
 
 
-Implementación de Funcionalidades
+## Implementación de Funcionalidades
 
 El proyecto incluye la implementación de las dos primeras funcionalidades principales:
 
@@ -89,7 +94,7 @@ Funcionalidad 2:
 
 
 
-Guía de Instalación y Ejecución
+## Guía de Instalación y Ejecución
 
 Clonar el repositorio:
 
