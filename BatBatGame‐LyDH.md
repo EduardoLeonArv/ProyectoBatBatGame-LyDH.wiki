@@ -1,24 +1,23 @@
 ``
 ![image](https://github.com/user-attachments/assets/2df9bb6f-5b91-41fd-b61e-eb6a2a414264)
 
-**Índice**
+[Introducción]
 
-**[Introducción]**
+[Estructura del Proyecto]
 
-**[Objetivos]**
+[Soporte de Herramientas]
 
-**[Requisitos del Proyecto]**
+[Compilación con Maven]
 
-**[Integrantes del Equipo]**
+[Documentación con Doxygen]
 
-**[Estructura del Repositorio]**
+[Análisis con SonarCloud]
 
-**[Guía de Instalación y Uso]**
+[Implementación de Funcionalidades]
 
-**[Contribución]**
+[Guía de Instalación y Ejecución]
 
-**[Licencia]**
-``
+
 
 
 
@@ -70,12 +69,46 @@ Jacoco Plugin: Para generar reportes de cobertura de código.
 Checkstyle Plugin: Para garantizar estándares de codificación.
 
 Documentación con Doxygen
+
 El proyecto incluye soporte para la generación automática de documentación utilizando Doxygen. El archivo de configuración Doxyfile se encuentra en el directorio principal.
 
 Análisis con SonarCloud
+
 SonarCloud se utiliza para analizar el código del proyecto en términos de calidad, seguridad y cumplimiento de estándares. Los resultados del análisis se encuentran en el siguiente enlace:
 👉 [SonarCloud del proyecto](enlace aqui)
 
 
 
+Implementación de Funcionalidades
+
+El proyecto incluye la implementación de las dos primeras funcionalidades principales:
+
+Funcionalidad 1:
+
+Funcionalidad 2:
+
+
+
+Guía de Instalación y Ejecución
+
+Clonar el repositorio:
+
+git clone https://github.com/EduardoLeonArv/ProyectoBatBatGame-LyDH.git
+
+cd ProyectoBatBatGame-LyDH
+
+Instalar dependencias con Maven:
+
+mvn install
+
+Ejecutar el proyecto:
+
+mvn exec:java
+
+Generar documentación:
+
+doxygen Doxyfile
+
+
+Esta wiki proporciona toda la información necesaria para el análisis, desarrollo y mantenimiento del proyecto BatBatGame - LyDH.
 
