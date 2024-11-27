@@ -38,14 +38,23 @@ Estructura del Proyecto
 El repositorio sigue una estructura organizada que facilita el desarrollo y análisis:
 
 ProyectoBatBatGame-LyDH/* 
+
 ├── src/                    # Código fuente del videojuego.
+
 ├── assets/                 # Recursos gráficos y de audio.
+
 ├── docs/                   # Documentación generada con Doxygen.
+
 ├── tests/                  # Casos de prueba.
+
 ├── pom.xml                 # Archivo de configuración Maven.
+
 ├── .gitignore              # Archivos y carpetas ignorados por Git.
+
 ├── README.md               # Descripción general del proyecto.
+
 └── LICENSE                 # Licencia del proyecto.
+
 
 
 
