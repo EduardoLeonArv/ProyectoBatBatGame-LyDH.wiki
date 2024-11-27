@@ -20,6 +20,9 @@
 **[Licencia]**
 
 
+
+
+
 Introducción
 
 BatBatGame es un proyecto desarrollado para la asignatura Laboratorio de Desarrollo y Herramientas (LyDH). Este videojuego busca ofrecer una experiencia entretenida mientras explora conceptos avanzados de programación y desarrollo colaborativo.
