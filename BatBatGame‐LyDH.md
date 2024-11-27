@@ -17,4 +17,4 @@
 
 [Contribución]
 
-[Licencia](https://chatgpt.com/c/6746ba4f-db40-800f-bb78-49516de12e24#licencia)
+[Licencia]
