@@ -3,6 +3,7 @@
 
 Índice
 [Introducción](https://chatgpt.com/c/6746ba4f-db40-800f-bb78-49516de12e24#introducci%C3%B3n)
+
 [Objetivos](https://chatgpt.com/c/6746ba4f-db40-800f-bb78-49516de12e24#objetivos)
 [Requisitos del Proyecto](https://chatgpt.com/c/6746ba4f-db40-800f-bb78-49516de12e24#requisitos-del-proyecto)
 [Integrantes del Equipo](https://chatgpt.com/c/6746ba4f-db40-800f-bb78-49516de12e24#integrantes-del-equipo)
