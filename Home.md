@@ -32,7 +32,7 @@ Configurar el entorno de desarrollo con herramientas modernas.
 Analizar y mejorar el código mediante la integración de herramientas como Maven, SonarCloud y Doxygen.
 Implementar y documentar nuevas funcionalidades.
 El repositorio oficial del proyecto se encuentra en GitHub:
-👉 [ProyectoBatBatGame - LyDH](enlace aqui)
+👉 [ProyectoBatBatGame - LyDH](https://github.com/tonikolaba/BatBat-Game)
 
 
 
@@ -80,7 +80,7 @@ El proyecto incluye soporte para la generación automática de documentación ut
 ### Análisis con SonarCloud
 
 SonarCloud se utiliza para analizar el código del proyecto en términos de calidad, seguridad y cumplimiento de estándares. Los resultados del análisis se encuentran en el siguiente enlace:
-👉 [SonarCloud del proyecto](enlace aqui)
+👉 [SonarCloud del proyecto](https://github.com/EduardoLeonArv/ProyectoBatBatGame-LyDH/runs/33630805318)
 
 
 
@@ -88,9 +88,15 @@ SonarCloud se utiliza para analizar el código del proyecto en términos de cali
 
 El proyecto incluye la implementación de las dos primeras funcionalidades principales:
 
-Funcionalidad 1:
+### Funcionalidad 1: Registro de Puntuaciones
 
-Funcionalidad 2:
+Se implementó una funcionalidad que permite registrar las puntuaciones de los jugadores en un archivo de texto llamado scores.txt. Este archivo actúa como un historial persistente, donde se guarda el nombre del jugador junto con su puntaje acumulado.
+
+### Funcionalidad 2: Modificación de la Clase GamePanel
+
+Se añadió un método saveScore() que guarda el nombre del jugador y su puntaje en el archivo scores.txt al finalizar el juego.
+
+El archivo se actualiza en modo de append, lo que garantiza que las puntuaciones de cada jugador se agreguen sin sobrescribir registros anteriores.
 
 
 
