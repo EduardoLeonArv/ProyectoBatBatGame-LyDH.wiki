@@ -80,7 +80,7 @@ El proyecto incluye soporte para la generación automática de documentación ut
 ### Análisis con SonarCloud
 
 SonarCloud se utiliza para analizar el código del proyecto en términos de calidad, seguridad y cumplimiento de estándares. Los resultados del análisis se encuentran en el siguiente enlace:
-👉 [SonarCloud del proyecto](https://github.com/EduardoLeonArv/ProyectoBatBatGame-LyDH/runs/33630805318)
+👉 [SonarCloud del proyecto](https://sonarcloud.io/component_measures?id=EduardoLeonArv_ProyectoBatBatGame-LyDH&branch=main&metric=new_duplicated_lines_density&view=list)
 
 
 
