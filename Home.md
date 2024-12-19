@@ -114,10 +114,6 @@ mvn install
 
 Ejecutar el proyecto:
 
-mvn exec:java
-
-Apartir de .jar:
-
 mvn package (para crear el ejecutable)
 
 java -jar .\target\batbatgame.jar
