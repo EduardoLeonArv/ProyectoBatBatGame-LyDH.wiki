@@ -116,6 +116,10 @@ Ejecutar el proyecto:
 
 mvn exec:java
 
+Apartir de .jar:
+
+java -jar .\target\batbatgame.jar
+
 Generar documentación:
 
 doxygen Doxyfile
